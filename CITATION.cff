@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+type: software
+title: "Quality & Quantity Infrared Thermography Pipeline"
+message: "If you use this software, please cite it using the metadata from this file."
+authors:
+  - family-names: "Ribeiro"
+    given-names: "João Alberto"
+    email: "joao@takotsubo.com.br"
+repository-code: "https://github.com/joaotakotsubo/quality_quantity_infrared_thermography_pipeline"
+license: "MIT"
+version: "1.0.0"
+date-released: "2026-03-19"
+abstract: "R pipeline supporting the article 'Infrared Thermography in Biomedical and Health-Related Research: A Scientometric Study Based on Scopus and Web of Science (1980–2025)' prepared for Quality & Quantity."
